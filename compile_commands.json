@@ -30,5 +30,6 @@
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "structs/struct_pointers.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c structs/struct_pointers.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "union/unions.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c union/unions.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "var_args/arg_lists.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c var_args/arg_lists.c"}
+,{"directory": "/Users/rd007905/Code/advanced-c", "file": "var_args/display_any_nums.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c var_args/display_any_nums.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "vla/main.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c vla/main.c"}
 ]
