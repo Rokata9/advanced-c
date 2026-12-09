@@ -4,6 +4,8 @@
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "binary-numbers-bits/main.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c binary-numbers-bits/main.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "complex-number-types/main.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c complex-number-types/main.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "flexible-array-members/main.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c flexible-array-members/main.c"}
+,{"directory": "/Users/rd007905/Code/advanced-c", "file": "function_pointers/function_pointers_arr.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c function_pointers/function_pointers_arr.c"}
+,{"directory": "/Users/rd007905/Code/advanced-c", "file": "function_pointers/qsort.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c function_pointers/qsort.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "pointers/area_peri.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c pointers/area_peri.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "pointers/double_pointers.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c pointers/double_pointers.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "pointers/main.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c pointers/main.c"}
@@ -24,5 +26,6 @@
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "structs/pass_struct_to_func.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c structs/pass_struct_to_func.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "structs/pragma_pack.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c structs/pragma_pack.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "structs/struct_pointers.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c structs/struct_pointers.c"}
+,{"directory": "/Users/rd007905/Code/advanced-c", "file": "union/unions.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c union/unions.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "vla/main.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c vla/main.c"}
 ]
