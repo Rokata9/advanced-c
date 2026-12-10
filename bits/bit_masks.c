@@ -16,6 +16,7 @@ int main(void)
 	printf("%d\n", z);
 
 	n = 120; // 01111000
+	unsigned char initial = n;
 
 	short int bit = 3;
 
@@ -23,10 +24,16 @@ int main(void)
 		printf("Bit %d is set.\n", bit);
 	}
 
-	n = n & ~BV(bit);
+	n &= ~BV(bit);
 
 	if (0 == (n & BV(bit))) {
 		printf("Bit %d was unset.\n", bit);
+	}
+
+	n |= BV(bit);
+
+	if (n == initial) {
+		printf("Bit %d was set back on.\n", bit);
 	}
 
 	return 0;
