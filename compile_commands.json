@@ -2,7 +2,9 @@
  {"directory": "/Users/rd007905/Code/advanced-c", "file": "arrays/memcpy.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c arrays/memcpy.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "arrays/modify_array.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c arrays/modify_array.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "binary-numbers-bits/main.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c binary-numbers-bits/main.c"}
+,{"directory": "/Users/rd007905/Code/advanced-c", "file": "bits/bit_masks.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c bits/bit_masks.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "bits/get_date.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c bits/get_date.c"}
+,{"directory": "/Users/rd007905/Code/advanced-c", "file": "bits/get_time.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c bits/get_time.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "complex-number-types/main.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c complex-number-types/main.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "flexible-array-members/main.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c flexible-array-members/main.c"}
 ,{"directory": "/Users/rd007905/Code/advanced-c", "file": "function_pointers/func_pointer_size.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c function_pointers/func_pointer_size.c"}
