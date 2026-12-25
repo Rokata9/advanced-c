@@ -20,6 +20,7 @@
 ,{"directory": "/Users/rosen/Code/advanced-c", "file": "recursion/factorize.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c recursion/factorize.c"}
 ,{"directory": "/Users/rosen/Code/advanced-c", "file": "recursion/numeric_converter.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c recursion/numeric_converter.c"}
 ,{"directory": "/Users/rosen/Code/advanced-c", "file": "recursion/papersizes.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c recursion/papersizes.c"}
+,{"directory": "/Users/rosen/Code/advanced-c", "file": "recursion/towers_of_hanoi.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c recursion/towers_of_hanoi.c"}
 ,{"directory": "/Users/rosen/Code/advanced-c", "file": "storage-classes/main.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c storage-classes/main.c"}
 ,{"directory": "/Users/rosen/Code/advanced-c", "file": "storage-classes/test_variables.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c storage-classes/test_variables.c"}
 ,{"directory": "/Users/rosen/Code/advanced-c", "file": "string_functions/fib_words.c", "command": "clang -std=c17 -g -O0 -Wall -Wextra -Icommon/include -c string_functions/fib_words.c"}
